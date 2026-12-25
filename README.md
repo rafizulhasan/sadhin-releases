@@ -2,7 +2,7 @@
 
 **স্বাধীন (Sadhin)** হলো Windows 10/11 (64-bit)-এর জন্য তৈরি একটি দ্রুতগতির, নেটিভ বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-vX.Y.Z.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাটসহ ইনস্টল হয়ে যাবে।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.1.1.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাটসহ ইনস্টল হয়ে যাবে।
 
 ---
 
@@ -32,9 +32,24 @@
 ## ডাউনলোড ও ইনস্টল
 
 1. ডান পাশের **Releases** (অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest)) পেজে যান।
-2. **`Sadhin-Setup-vX.Y.Z.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন।
-3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-vX.Y.Z-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (একই ফোল্ডারে `data\avro_dict.gz` রাখুন)।
+2. **`Sadhin-Setup-v1.1.1.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন।
+3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.1.1-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (একই ফোল্ডারে `data\avro_dict.gz` রাখুন)।
 
 ---
 
-**Creator & Maintainer:** MD. RAFIZUL HASAN (মোঃ রাফিজুল হাসান) · [Telegram](https://t.me/mdrafizulhasan)
+## Credits & Acknowledgments (কৃতজ্ঞতা ও ক্রেডিট)
+
+এই প্রজেক্টটি তৈরি করতে যাদের কাজ, ওপেন-সোর্স কোড, ডিজাইন অনুপ্রেরণা এবং প্রযুক্তিগত সহায়তা গুরুত্বপূর্ণ ভূমিকা রেখেছে, সবার প্রতি আন্তরিক কৃতজ্ঞতা:
+
+### নির্মাতা ও কন্ট্রিবিউটর (Creator & Contributors)
+- **Creator & Maintainer (নির্মাতা ও রক্ষণাবেক্ষণকারী):** **MD. RAFIZUL HASAN (মোঃ রাফিজুল হাসান)** — মূল ভাবনা, প্রোডাক্ট ডিজাইন, ইউজার এক্সপেরিয়েন্স ও রক্ষণাবেক্ষণ · [Telegram](https://t.me/mdrafizulhasan)
+- **AI Contributor (এআই কন্ট্রিবিউটর):** **Gemini (Google AI)** — সফটওয়্যার আর্কিটেকচার, Rust / Win32 / Tauri v2 কোডিং, অফিশিয়াল অভ্র ইঞ্জিন পোর্টিং, ডিবাগিং ও GitHub Actions অটোমেশন সহায়তা
+
+### বাংলা টাইপিং ইঞ্জিন ও লেআউট অনুপ্রেরণা (Engines & Layout Inspiration)
+- **Avro Keyboard (`mugli/Avro-Keyboard` — OmicronLab / Mehdi Hasan Khan):** অফিশিয়াল ওপেন-সোর্স (**MPL-2.0**) অভ্র ফোনেটিক ইঞ্জিন, ১,৫৯,৪২৬+ বাংলা শব্দের অভিধান (`Database.db3`), ৭৩৭টি সাফিক্স রুল, ২,৪৭৩টি AutoCorrect ডেটাবেস (`autodict.dct`) এবং ভার্টিকাল সাজেশন প্রিভিউ উইন্ডো আর্কিটেকচার।
+- **Bijoy / বিজয় বায়ান্ন (Ananda Computers / Mustafa Jabbar):** জনপ্রিয় বাংলা ক্লাসিক/ফিক্সড কিবোর্ড লেআউট ওয়ার্কফ্লো, ANSI (`SutonnyMJ`) টাইপিং অভিজ্ঞতা এবং কমপ্যাক্ট ফ্লোটিং মোড-সুইচার ও সিস্টেম ট্রে ব্যবহারবান্ধব ধারণার অনুপ্রেরণা।
+
+### ওপেন-সোর্স টেকনোলজি ও টুলস (Open-Source Stack)
+- **Rust & `windows-rs` (Microsoft):** জিরো-ল্যাগ ৬৪-বিট নেটিভ Win32 কিবোর্ড হুক (`WH_KEYBOARD_LL`), `SendInput` ও মেমোরি-সেফ কোর ইঞ্জিন।
+- **Tauri v2:** হালকা ও আধুনিক Windows 11 On-Demand Settings স্টুডিও।
+- **Inno Setup (Jordan Russell & Martijn Laan):** সিঙ্গেল-ফাইল ডাবল-ক্লিক Windows ইনস্টলার প্যাকেজিং।
