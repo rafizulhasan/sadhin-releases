@@ -2,39 +2,41 @@
 
 **স্বাধীন (Sadhin)** হলো Windows 10/11 (64-bit)-এর জন্য তৈরি একটি দ্রুতগতির, নেটিভ বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.2.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাটসহ ইনস্টল হয়ে যাবে।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.3.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাট এবং **SutonnyPro ফন্ট প্যাকসহ** ইনস্টল হয়ে যাবে।
 
 ---
 
 ## প্রধান ফিচারসমূহ (Key Features)
 
-- **৪টি টাইপিং মোড:**
-  - **English** (নীল ট্রে আইকন)
-  - **Bangla Unicode** (হলুদ ট্রে আইকন)
-  - **Bangla Avro Phonetic** (সবুজ ট্রে আইকন)
-  - **Bangla Classic / ANSI (SutonnyMJ)** (লাল ট্রে আইকন)
-- **নতুন — লাইভ বানান ও শব্দ সাজেশন বার (Unicode ও Classic/বিজয়):** টাইপ করার সময় কার্সারের ঠিক উপরেই জিরো-ল্যাগ বাংলা একাডেমি প্রমিত বানান সংশোধন ও ১,৫৯,৪২৬ শব্দের অটো-কমপ্লিশন সাজেশন বার (`Tab` · `↑` / `↓` · ক্লিক); Settings ও সিস্টেম ট্রে থেকে যেকোনো সময় অন/অফ করা যাবে।
+- **৪টি টাইপিং মোড ও আধুনিক সিস্টেম ট্রে আইকন:**
+  - **English** (নীল গ্রেডিয়েন্ট `E` ট্রে আইকন)
+  - **Bangla Unicode** (হলুদ গ্রেডিয়েন্ট `U` ট্রে আইকন)
+  - **Bangla Avro Phonetic** (সবুজ গ্রেডিয়েন্ট `অ` ট্রে আইকন)
+  - **Bangla Classic / ANSI (SutonnyMJ / SutonnyPro)** (লাল গ্রেডিয়েন্ট `B` ট্রে আইকন)
+- **নতুন — SutonnyPro ফন্ট প্যাক (৪টি স্টাইল):** ইনস্টলার চালালেই `SutonnyPro` (Regular, Bold, Italic, Bold Italic) সরাসরি Windows-এ ইনস্টল হয়ে যাবে।
+- **নতুন — মডার্ন Windows 11 UI (ফ্লোটিং পিল ও লাইভ সাজেশন বার):** চিকুন গ্রিন বর্ডারযুক্ত আধুনিক লাইভ বানান ও শব্দ সাজেশন বার (Unicode ও Classic/বিজয় মোডে কার্সারের উপরে), জিরো-ফ্লিকার ডাবল-বাফার্ড ফ্লোটিং পিল এবং আধুনিক সিস্টেম ট্রে আইকন।
+- **নতুন — ইউনিভার্সাল কাস্টম শর্টকাট:** English, Unicode, Avro ও Classic-এর সব ডিফল্ট শর্টকাট অক্ষত রেখেই প্রতিটির পাশে যেকোনো ইউনিভার্সাল বাটন (`F1–F12`, `Insert`, `Pause`, Numpad অথবা `Ctrl + Alt + Z`-এর মতো যেকোনো কম্বো) সেট করা যায়।
 - **পূর্ণাঙ্গ অভ্র ফোনেটিক ইঞ্জিন:** ১,৫৯,৪২৬+ বাংলা শব্দের ডিকশনারি, ৭৩৭টি বিভক্তি/সাফিক্স রুল, ২,৪৭৩টি AutoCorrect এবং Windows 11 ডার্ক/লাইট **ভার্টিকাল Preview Window** (`↑` / `↓` / `Tab` / `Space` / `Enter` / `Esc` / ক্লিক)।
-- **ফ্লোটিং পিল ও সিস্টেম ট্রে:** এক ক্লিকে মোড পরিবর্তন, Settings খোলা এবং ট্রেতে মিনিমাইজ (`—`) করার সুবিধা।
 - **ইনস্ট্যান্ট কনভার্টার ও অটো-সুইচ:** সিলেক্টেড টেক্সট সাথে সাথে ANSI ↔ Unicode কনভার্ট (`Ctrl+Shift+U`) এবং অ্যাপ অনুযায়ী অটো মোড সুইচ।
 - **অ্যাপের ভেতরেই আপডেট (In-App Auto-Updater):** নতুন ভার্সন রিলিজ হলে **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে ডাউনলোড ও ইনস্টল।
 
-## শর্টকাট কী (Default Shortcuts)
+## ডিফল্ট ও ইউনিভার্সাল শর্টকাট কী
 
-| কাজ | শর্টকাট |
-|---|---|
-| Bangla Unicode টগল | `Ctrl + Alt + V` |
-| Bangla Avro Phonetic টগল | `Ctrl + Alt + A` |
-| Bangla Classic (ANSI) টগল | `Ctrl + Alt + B` |
-| সব মোড সাইকেল | `F12` |
-| সিলেক্টেড টেক্সট কনভার্ট (ANSI ↔ Unicode) | `Ctrl + Shift + U` |
-| যুক্তাক্ষর চিট-শিট ও লেআউট গাইড | `Ctrl + Alt + H` |
+| কাজ | ডিফল্ট শর্টকাট | কাস্টম ইউনিভার্সাল কী |
+|---|---|---|
+| English মোড | `Ctrl + Alt + E` | Settings → শর্টকাট থেকে যেকোনো কী (যেমন `F1`) |
+| Bangla Unicode টগল | `Ctrl + Alt + V` | যেকোনো কী (`F1–F12` বা কম্বো) |
+| Bangla Avro Phonetic টগল | `Ctrl + Alt + A` | যেকোনো কী (`F1–F12` বা কম্বো) |
+| Bangla Classic (ANSI) টগল | `Ctrl + Alt + B` | যেকোনো কী (যেমন `Ctrl + Alt + Z`) |
+| সব মোড সাইকেল | `F12` | যেকোনো কী |
+| সিলেক্টেড টেক্সট কনভার্ট (ANSI ↔ Unicode) | `Ctrl + Shift + U` | যেকোনো কী |
+| যুক্তাক্ষর চিট-শিট ও লেআউট গাইড | `Ctrl + Alt + H` | যেকোনো কী |
 
 ## ডাউনলোড ও ইনস্টল
 
 1. ডান পাশের **Releases** (অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest)) পেজে যান।
-2. **`Sadhin-Setup-v1.2.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন।
-3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.2.0-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (একই ফোল্ডারে `data\avro_dict.gz` রাখুন)।
+2. **`Sadhin-Setup-v1.3.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল হবে)।
+3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.3.0-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (ভেতরেই `data\avro_dict.gz` ও `fonts\` ফোল্ডার আছে)।
 
 ---
 
@@ -53,4 +55,4 @@
 ### ওপেন-সোর্স টেকনোলজি ও টুলস (Open-Source Stack)
 - **Rust & `windows-rs` (Microsoft):** জিরো-ল্যাগ ৬৪-বিট নেটিভ Win32 কিবোর্ড হুক (`WH_KEYBOARD_LL`), `SendInput` ও মেমোরি-সেফ কোর ইঞ্জিন।
 - **Tauri v2:** হালকা ও আধুনিক Windows 11 On-Demand Settings স্টুডিও।
-- **Inno Setup (Jordan Russell & Martijn Laan):** সিঙ্গেল-ফাইল ডাবল-ক্লিক Windows ইনস্টলার প্যাকেজিং।
+- **Inno Setup (Jordan Russell & Martijn Laan):** সিঙ্গেল-ফাইল ডাবল-ক্লিক Windows ইনস্টলার ও অটো-ফন্ট প্যাকেজিং।
