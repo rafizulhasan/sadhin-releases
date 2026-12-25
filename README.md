@@ -2,7 +2,7 @@
 
 **স্বাধীন (Sadhin)** হলো Windows 10/11 (64-bit)-এর জন্য তৈরি একটি দ্রুতগতির, নেটিভ বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.1.1.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাটসহ ইনস্টল হয়ে যাবে।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.2.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাটসহ ইনস্টল হয়ে যাবে।
 
 ---
 
@@ -13,6 +13,7 @@
   - **Bangla Unicode** (হলুদ ট্রে আইকন)
   - **Bangla Avro Phonetic** (সবুজ ট্রে আইকন)
   - **Bangla Classic / ANSI (SutonnyMJ)** (লাল ট্রে আইকন)
+- **নতুন — লাইভ বানান ও শব্দ সাজেশন বার (Unicode ও Classic/বিজয়):** টাইপ করার সময় কার্সারের ঠিক উপরেই জিরো-ল্যাগ বাংলা একাডেমি প্রমিত বানান সংশোধন ও ১,৫৯,৪২৬ শব্দের অটো-কমপ্লিশন সাজেশন বার (`Tab` · `↑` / `↓` · ক্লিক); Settings ও সিস্টেম ট্রে থেকে যেকোনো সময় অন/অফ করা যাবে।
 - **পূর্ণাঙ্গ অভ্র ফোনেটিক ইঞ্জিন:** ১,৫৯,৪২৬+ বাংলা শব্দের ডিকশনারি, ৭৩৭টি বিভক্তি/সাফিক্স রুল, ২,৪৭৩টি AutoCorrect এবং Windows 11 ডার্ক/লাইট **ভার্টিকাল Preview Window** (`↑` / `↓` / `Tab` / `Space` / `Enter` / `Esc` / ক্লিক)।
 - **ফ্লোটিং পিল ও সিস্টেম ট্রে:** এক ক্লিকে মোড পরিবর্তন, Settings খোলা এবং ট্রেতে মিনিমাইজ (`—`) করার সুবিধা।
 - **ইনস্ট্যান্ট কনভার্টার ও অটো-সুইচ:** সিলেক্টেড টেক্সট সাথে সাথে ANSI ↔ Unicode কনভার্ট (`Ctrl+Shift+U`) এবং অ্যাপ অনুযায়ী অটো মোড সুইচ।
@@ -32,8 +33,8 @@
 ## ডাউনলোড ও ইনস্টল
 
 1. ডান পাশের **Releases** (অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest)) পেজে যান।
-2. **`Sadhin-Setup-v1.1.1.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন।
-3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.1.1-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (একই ফোল্ডারে `data\avro_dict.gz` রাখুন)।
+2. **`Sadhin-Setup-v1.2.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন।
+3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.2.0-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (একই ফোল্ডারে `data\avro_dict.gz` রাখুন)।
 
 ---
 
