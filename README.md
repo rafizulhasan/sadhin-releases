@@ -1,63 +1,58 @@
-﻿# স্বাধীন (Sadhin) — Windows 11 Bangla Typing Studio
+﻿# স্বাধীন (Sadhin) — Windows & Linux Bangla Typing Studio
 
-**স্বাধীন (Sadhin)** হলো Windows 10/11 (64-bit)-এর জন্য তৈরি একটি ১০০% পিওর নেটিভ **Rust + Win32 + Direct2D** বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও (**জিরো WebView2, মাত্র ১টি প্রসেস, চরম হালকা র‍্যাম**)।
+**স্বাধীন (Sadhin)** হলো **Windows 10/11 (64-bit)** এবং **Linux (64-bit · Wayland & X11)**-এর জন্য তৈরি একটি ১০০% পিওর নেটিভ **Rust** বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও (**জিরো WebView2, চরম হালকা র‍্যাম**)।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে সর্বশেষ **`Sadhin-Setup-v1.8.0.exe`** (~৩.৮ MB) ডাউনলোড করে ডাবল-ক্লিক করলেই Desktop ও Start Menu শর্টকাট এবং **SutonnyPro ফন্ট প্যাকসহ** ইনস্টল হয়ে যাবে।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release (v1.8.0)](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে আপনার অপারেটিং সিস্টেম অনুযায়ী **Windows** অথবা **Linux** ভার্সন ডাউনলোড করুন।
+
+---
+
+## ডাউনলোড ও ইনস্টল (Windows ও Linux)
+
+| অপারেটিং সিস্টেম | ফাইল | ইনস্টলেশন পদ্ধতি |
+|---|---|---|
+| **Windows 10/11 (64-bit)** | `Sadhin-Setup-v1.8.0.exe` | ডাবল-ক্লিক করে ইনস্টল করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল) |
+| **Windows Portable** | `Sadhin-v1.8.0-Windows-x64-Portable.zip` | আনজিপ করে সরাসরি `Sadhin.exe` চালু করুন |
+| **Ubuntu / Debian / Mint** | `Sadhin-v1.8.0-Linux-x64.deb` | `sudo apt install ./Sadhin-v1.8.0-Linux-x64.deb && sadhin-linux --setup` |
+| **Fedora / Arch / অন্যান্য Linux** | `Sadhin-v1.8.0-Linux-x64.tar.gz` | আনজিপ করে `./install.sh` রান করুন, এরপর `sadhin-linux --setup` |
+
+> **Linux ইনপুট সোর্স যোগ করা:** ইনস্টলের পর **Settings → Keyboard → Input Sources** থেকে **Bangla (Sadhin)** যুক্ত করে নিন।
 
 ---
 
 ## প্রধান ফিচারসমূহ (Key Features)
 
-- **নতুন — ১০০% পিওর Rust + Win32 + Direct2D / DirectWrite স্টুডিও (জিরো WebView2):** Tauri ও Edge WebView2 সম্পূর্ণ বাদ দিয়ে পুরো Settings স্টুডিওকে নেটিভ **Direct2D + DirectWrite** দিয়ে Soft Tactile 3D ডিজাইনে তৈরি করা হয়েছে — মাত্র **১টি প্রসেস**, ব্যাকগ্রাউন্ডে **~৫ MB** ও Settings খোলা অবস্থায় **~১৫–২৫ MB র‍্যাম**, ইনস্ট্যান্ট ওপেন (<৫০ ms), এবং ছোট উইন্ডো থেকে ফুলস্ক্রিন পর্যন্ত সম্পূর্ণ রেসপনসিভ।
-- **সমন্বিত 3D ফ্লোটিং ওভারলে:** **3D ফ্লোটিং পিল**, **3D কার্সার মোড ব্যাজ** (সফট ড্রপ শ্যাডো ও ৬০fps ফেড-আউট), **3D ভয়েস ক্যাপসুল** (৫টি অ্যানিমেটেড 3D সাউন্ড-ইকুয়ালাইজার বার), **3D অনুবাদ স্ল্যাব** ও **3D লাইভ সাজেশন বার**।
-- **টানা বাংলা ভয়েস রেকর্ড ও স্টপ করলে একবারে পেস্ট (ডিফল্ট চালু):** কথা বলার মাঝে বিরতি দিলেও আর মাঝপথে টাইপ হয়ে যাবে না — যতক্ষণ কথা বলবেন রেকর্ড জমা থাকবে এবং **স্টপ (`Ctrl + Alt + M`)** করার সাথে সাথেই সব কথা একত্রিত হয়ে ক্লিপবোর্ড অক্ষত রেখে একসাথে পেস্ট হবে।
-- **ভয়েস স্টার্ট/স্টপ বিপ সাউন্ড ও অপশনাল Gemini AI বাংলা পলিশ:** ভয়েস চালু ও বন্ধে মিষ্টি নেটিভ চাইম সাউন্ড, এবং Settings → ভয়েস টাইপিং থেকে অপশনাল **Gemini AI পলিশ** চালু করলে স্টপ করার পর পুরো লেখায় স্বাভাবিক **দাঁড়ি (`।`), কমা (`,`), প্রশ্নবোধক (`?`)**, সেল্ফ-কারেকশন ও **বাংলা একাডেমি প্রমিত বানান** ঠিক করে পেস্ট করবে।
-- **রিয়েল-টাইম বাংলা → ইংরেজি অনুবাদ (`Ctrl + Alt + T`):** ডিফল্টভাবে বন্ধ (`0 MB` RAM, `0%` CPU)। Windows `WinHTTP` ভিত্তিক **Free Google Translate** ও **Gemini AI** (সঠিক গ্রামার ও টোন)। কেবল `Ctrl + Alt + T` অনুবাদ মোড সক্রিয় থাকা অবস্থাতেই ভয়েস বা টাইপিং ইংরেজিতে অনুবাদ হবে।
-- **৪টি টাইপিং মোড ও আধুনিক সিস্টেম ট্রে আইকন:**
-  - **English** (নীল গ্রেডিয়েন্ট `E` ট্রে আইকন)
-  - **Bangla Unicode** (হলুদ গ্রেডিয়েন্ট `U` ট্রে আইকন)
-  - **Bangla Avro Phonetic** (সবুজ গ্রেডিয়েন্ট `অ` ট্রে আইকন)
-  - **Bangla Classic / ANSI (SutonnyMJ / SutonnyPro)** (লাল গ্রেডিয়েন্ট `B` ট্রে আইকন)
-- **SutonnyPro ফন্ট প্যাক (৪টি স্টাইল):** ইনস্টলার চালালেই `SutonnyPro` (Regular, Bold, Italic, Bold Italic) সরাসরি Windows-এ ইনস্টল হয়ে যাবে।
-- **ইউনিভার্সাল কাস্টম শর্টকাট:** প্রতিটি মোডের ডিফল্ট শর্টকাট অক্ষত রেখেই পাশে যেকোনো ইউনিভার্সাল বাটন (`F1–F12`, `Insert`, `Pause`, Numpad অথবা `Ctrl + Alt + Z`-এর মতো যেকোনো কম্বো) সেট করা যায়।
-- **পূর্ণাঙ্গ অভ্র ফোনেটিক ইঞ্জিন:** ১,৫৯,৪২৬+ বাংলা শব্দের ডিকশনারি, ৭৩৭টি বিভক্তি/সাফিক্স রুল, ২,৪৭৩টি AutoCorrect এবং Windows 11 ডার্ক/লাইট **3D ভার্টিকাল Preview Window**।
-- **ইনস্ট্যান্ট কনভার্টার ও ইন-অ্যাপ অটো-আপডেটার:** সিলেক্টেড টেক্সট সাথে সাথে ANSI ↔ Unicode কনভার্ট (`Ctrl+Shift+U`) এবং **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে নতুন ভার্সন আপডেট।
+### Windows 10/11 (Pure Rust + Win32 + Direct2D / DirectWrite)
+- **১০০% পিওর Rust + Direct2D স্টুডিও (জিরো WebView2):** Tauri ও Edge WebView2 সম্পূর্ণ বাদ দিয়ে পুরো Settings স্টুডিওকে নেটিভ **Direct2D + DirectWrite** দিয়ে Soft Tactile 3D ডিজাইনে তৈরি করা হয়েছে — মাত্র **১টি প্রসেস**, ব্যাকগ্রাউন্ডে **~৫ MB** ও Settings খোলা অবস্থায় **~১৫–২৫ MB র‍্যাম**, ইনস্ট্যান্ট ওপেন (<৫০ ms), এবং ছোট উইন্ডো থেকে ফুলস্ক্রিন পর্যন্ত সম্পূর্ণ রেসপনসিভ।
+- **সমন্বিত 3D ফ্লোটিং ওভারলে:** **3D ফ্লোটিং পিল**, **3D কার্সার মোড ব্যাজ**, **3D ভয়েস ক্যাপসুল** (৫টি অ্যানিমেটেড ইকুয়ালাইজার বার), **3D অনুবাদ স্ল্যাব** ও **3D লাইভ সাজেশন বার**।
+- **টানা বাংলা ভয়েস রেকর্ড ও Gemini AI পলিশ (`Ctrl + Alt + M`):** কথা বলার মাঝে বিরতি দিলেও রেকর্ড জমা হয়ে স্টপ করলে একসাথে পেস্ট হয়; অপশনাল **Gemini AI পলিশ** চালু করলে দাঁড়ি, কমা, সেল্ফ-কারেকশন ও বাংলা একাডেমি প্রমিত বানান ঠিক করে দেয়।
+- **রিয়েল-টাইম বাংলা → ইংরেজি অনুবাদ (`Ctrl + Alt + T`):** Free Google Translate ও Gemini AI (গ্রামার + টোন), জিরো-ব্লোট Lazy-Start।
+- **ইউনিভার্সাল কাস্টম শর্টকাট, অ্যাপ অটো-সুইচ ও ১-ক্লিক আপডেট:** ডিফল্ট শর্টকাটের পাশাপাশি নিজের পছন্দের `F1–F12` বা যেকোনো কী, এবং **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে আপডেট।
 
-## ডিফল্ট ও ইউনিভার্সাল শর্টকাট কী
+### Linux (Pure Rust + Native IBus · Wayland & X11)
+- **১০০% নেটিভ Wayland ও X11 সাপোর্ট:** অফিশিয়াল `libibus-1.0` ব্রিজের মাধ্যমে GNOME, KDE, Chrome, VS Code, LibreOffice ও Terminal-এ নিখুঁতভাবে বাংলা টাইপ।
+- **একই কোর ইঞ্জিন ও ৪টি মোড:** English, Bangla Unicode, অফিশিয়াল **অভ্র ফোনেটিক** (১,৫৯,৪২৬+ শব্দ, ৭৩৭ সাফিক্স, ২,৪৭৩ AutoCorrect) এবং **ক্লাসিক / বিজয় ANSI** (৪২৩+ যুক্তাক্ষর)।
+- **নেটিভ IBus সাজেশন ও টপ-বার সুইচার:** কার্সারের কাছেই লাইভ অভ্র ও বানান সাজেশন পপআপ, GNOME/KDE টপ-বার থেকে ১-ক্লিক মোড সুইচ, CLI কনভার্টার (`sadhin-linux --convert auto`) এবং ৪টি **SutonnyPro** ফন্ট অটো-ইনস্টল।
 
-| কাজ | ডিফল্ট শর্টকাট | কাস্টম ইউনিভার্সাল কী |
-|---|---|---|
-| English মোড | `Ctrl + Alt + E` | Settings → শর্টকাট থেকে যেকোনো কী (যেমন `F1`) |
-| Bangla Unicode টগল | `Ctrl + Alt + V` | যেকোনো কী (`F1–F12` বা কম্বো) |
-| Bangla Avro Phonetic টগল | `Ctrl + Alt + A` | যেকোনো কী (`F1–F12` বা কম্বো) |
-| Bangla Classic (ANSI) টগল | `Ctrl + Alt + B` | যেকোনো কী (যেমন `Ctrl + Alt + Z`) |
-| বাংলা ভয়েস টাইপিং (শুরু / স্টপ) | `Ctrl + Alt + M` | যেকোনো কী |
-| রিয়েল-টাইম বাংলা → ইংরেজি অনুবাদ | `Ctrl + Alt + T` | যেকোনো কী |
-| সব মোড সাইকেল | `F12` | যেকোনো কী |
-| সিলেক্টেড টেক্সট কনভার্ট (ANSI ↔ Unicode) | `Ctrl + Shift + U` | যেকোনো কী |
-| যুক্তাক্ষর চিট-শিট ও লেআউট গাইড | `Ctrl + Alt + H` | যেকোনো কী |
+## ডিফল্ট শর্টকাট কী (Windows ও Linux)
 
-## ডাউনলোড ও ইনস্টল
-
-1. ডান পাশের **Releases** (অথবা [Latest Release](https://github.com/rafizulhasan/sadhin-releases/releases/latest)) পেজে যান।
-2. **`Sadhin-Setup-v1.8.0.exe`** ডাউনলোড করে ডাবল-ক্লিক করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল হবে)।
-3. পোর্টেবল ব্যবহার করতে চাইলে **`Sadhin-v1.8.0-Windows-x64-Portable.zip`** আনজিপ করে `Sadhin.exe` চালু করুন (ভেতরেই `data\avro_dict.gz` ও `fonts\` ফোল্ডার আছে)।
+| কাজ | ডিফল্ট শর্টকাট |
+|---|---|
+| English মোড | `Ctrl + Alt + E` |
+| Bangla Unicode টগল | `Ctrl + Alt + V` |
+| Bangla Avro Phonetic টগল | `Ctrl + Alt + A` |
+| Bangla Classic (ANSI) টগল | `Ctrl + Alt + B` |
+| সব মোড সাইকেল | `F12` |
+| সিলেক্টেড টেক্সট কনভার্ট (Windows) | `Ctrl + Shift + U` |
+| বাংলা ভয়েস টাইপিং (Windows) | `Ctrl + Alt + M` |
+| লাইভ বাংলা → ইংরেজি অনুবাদ (Windows) | `Ctrl + Alt + T` |
+| যুক্তাক্ষর চিট-শিট (Windows) | `Ctrl + Alt + H` |
 
 ---
 
 ## Credits & Acknowledgments (কৃতজ্ঞতা ও ক্রেডিট)
 
-এই প্রজেক্টটি তৈরি করতে যাদের কাজ, ওপেন-সোর্স কোড, ডিজাইন অনুপ্রেরণা এবং প্রযুক্তিগত সহায়তা গুরুত্বপূর্ণ ভূমিকা রেখেছে, সবার প্রতি আন্তরিক কৃতজ্ঞতা:
-
-### নির্মাতা ও কন্ট্রিবিউটর (Creator & Contributors)
-- **Creator & Maintainer (নির্মাতা ও রক্ষণাবেক্ষণকারী):** **MD. RAFIZUL HASAN (মোঃ রাফিজুল হাসান)** — মূল ভাবনা, প্রোডাক্ট ডিজাইন, ইউজার এক্সপেরিয়েন্স ও রক্ষণাবেক্ষণ · [Telegram](https://t.me/mdrafizulhasan)
-- **AI Contributor (এআই কন্ট্রিবিউটর):** **Gemini (Google AI)** — সফটওয়্যার আর্কিটেকচার, পিওর Rust / Win32 / Direct2D কোডিং, অফিশিয়াল অভ্র ইঞ্জিন পোর্টিং, ডিবাগিং ও GitHub Actions অটোমেশন সহায়তা
-
-### বাংলা টাইপিং ইঞ্জিন ও লেআউট অনুপ্রেরণা (Engines & Layout Inspiration)
-- **Avro Keyboard (`mugli/Avro-Keyboard` — OmicronLab / Mehdi Hasan Khan):** অফিশিয়াল ওপেন-সোর্স (**MPL-2.0**) অভ্র ফোনেটিক ইঞ্জিন, ১,৫৯,৪২৬+ বাংলা শব্দের অভিধান (`Database.db3`), ৭৩৭টি সাফিক্স রুল, ২,৪৭৩টি AutoCorrect ডেটাবেস (`autodict.dct`) এবং ভার্টিকাল সাজেশন প্রিভিউ উইন্ডো আর্কিটেকচার।
-- **Bijoy / বিজয় বায়ান্ন (Ananda Computers / Mustafa Jabbar):** জনপ্রিয় বাংলা ক্লাসিক/ফিক্সড কিবোর্ড লেআউট ওয়ার্কফ্লো, ANSI (`SutonnyMJ`) টাইপিং অভিজ্ঞতা এবং কমপ্যাক্ট ফ্লোটিং মোড-সুইচার ও সিস্টেম ট্রে ব্যবহারবান্ধব ধারণার অনুপ্রেরণা।
-
-### ওপেন-সোর্স টেকনোলজি ও টুলস (Open-Source Stack)
-- **Rust & `windows-rs` (Microsoft):** জিরো-ল্যাগ ৬৪-বিট নেটিভ Win32 কিবোর্ড হুক (`WH_KEYBOARD_LL`), `SendInput` ও মেমোরি-সেফ কোর ইঞ্জিন।
-- **Direct2D & DirectWrite:** জিরো-WebView2, ১-প্রসেস, হার্ডওয়্যার-অ্যাক্সিলারেটেড Soft Tactile 3D Settings স্টুডিও ও নিখুঁত বাংলা রেন্ডারিং।
-- **Inno Setup (Jordan Russell & Martijn Laan):** সিঙ্গেল-ফাইল ডাবল-ক্লিক Windows ইনস্টলার ও অটো-ফন্ট প্যাকেজিং।
+- **Creator & Maintainer (নির্মাতা ও রক্ষণাবেক্ষণকারী):** **MD. RAFIZUL HASAN (মোঃ রাফিজুল হাসান)** · [Telegram](https://t.me/mdrafizulhasan)
+- **AI Contributor (এআই কন্ট্রিবিউটর):** **Gemini (Google AI)** — সফটওয়্যার আর্কিটেকচার, পিওর Rust / Win32 / Direct2D / Linux IBus কোডিং, অফিশিয়াল অভ্র ইঞ্জিন পোর্টিং ও GitHub Actions অটোমেশন সহায়তা
+- **Avro Keyboard (`mugli/Avro-Keyboard` — OmicronLab / Mehdi Hasan Khan):** অফিশিয়াল ওপেন-সোর্স (**MPL-2.0**) অভ্র ফোনেটিক ইঞ্জিন, ১,৫৯,৪২৬+ বাংলা শব্দের অভিধান, ৭৩৭টি সাফিক্স রুল ও ২,৪৭৩টি AutoCorrect ডেটাবেস
+- **Bijoy / বিজয় বায়ান্ন (Ananda Computers / Mustafa Jabbar):** জনপ্রিয় বাংলা ক্লাসিক লেআউট ও ANSI (`SutonnyMJ`) টাইপিং অভিজ্ঞতার অনুপ্রেরণা
+- **Open-Source Stack:** Rust, `windows-rs` (Microsoft), Direct2D / DirectWrite, `libibus-1.0` ও Inno Setup
