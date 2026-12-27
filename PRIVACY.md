@@ -4,10 +4,11 @@
 **Developer / Publisher:** MD. RAFIZUL HASAN  
 **Contact:** https://github.com/rafizulhasan/sadhin-releases/issues
 
-## 1. Core Typing Engine (100% Local & Offline)
-**Sadhin** is a desktop Bangla typing utility. All keyboard typing modes — **English**, **Bangla Unicode**, **Phonetic Bangla (Avro-compatible)**, and **Classic Bangla (ANSI)** — along with offline dictionaries, spelling suggestions, ANSI ↔ Unicode conversion, and settings operate **100% locally on your device**.
+## 1. Core Typing Engine & Word Converter (100% Local & Offline)
+**Sadhin** is a desktop Bangla typing utility. All keyboard typing modes — **English**, **Bangla Unicode**, **Phonetic Bangla (Avro-compatible)**, and **Classic Bangla (ANSI)** — along with offline dictionaries, spelling suggestions, ANSI ↔ Unicode text conversion, **Word document (`.docx` / `.doc`) conversion**, and settings operate **100% locally on your device**.
 
-- Sadhin **never logs, records, stores, or transmits your keystrokes** to any developer server or third party.
+- Sadhin **never logs, records, stores, or transmits your keystrokes** or converted Word documents to any developer server or third party.
+- Legacy `.doc` conversion (when explicitly initiated by the user) invokes the locally installed Microsoft Word or LibreOffice with macros and external link updates disabled; zero document data leaves your PC.
 - Your configuration (`config.json`) is saved locally in your Windows user profile (`%LOCALAPPDATA%\Sadhin\`).
 
 ## 2. Optional Internet-Connected Features (Disabled by Default)
@@ -15,7 +16,7 @@ Sadhin includes two **strictly opt-in** features that are **OFF by default** and
 
 1. **Optional Real-Time Bangla → English Translation (`Ctrl + Alt + T`):**
    - When enabled and triggered by you, only the specific text you explicitly type or dictate for translation is sent directly from your PC to the translation backend you chose (**Google Translate / MyMemory** or **Google Gemini API** using your own API key).
-   - If you provide a personal Gemini API key, it is stored locally on your PC under `%LOCALAPPDATA%\Sadhin\translate_gemini.key` and is sent only to Google's official Gemini API endpoint.
+   - If you provide a personal Gemini API key, it is encrypted at rest using **Windows DPAPI** (tied to your Windows user account) inside `%LOCALAPPDATA%\Sadhin\translate_gemini.key` and is sent strictly over HTTPS only to Google's official Gemini API endpoint.
 2. **Optional Bangla Voice Typing Helper (`Ctrl + Alt + M`):**
    - When enabled by you, Sadhin opens a local-only helper page on `127.0.0.1` in your browser using the browser's built-in Web Speech API. Audio is processed by your browser's speech recognition service according to your browser's privacy policy. Sadhin does not record or store audio files.
    - If you also opt in to **Gemini AI Bangla Polish**, the dictated Bangla text is sent directly to Google's Gemini API using your own API key to add punctuation and standard spelling.
