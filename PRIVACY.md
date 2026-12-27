@@ -1,0 +1,31 @@
+# Privacy Policy — Sadhin (স্বাধীন)
+
+**Effective Date:** December 27, 2026  
+**Developer / Publisher:** MD. RAFIZUL HASAN  
+**Contact:** https://github.com/rafizulhasan/sadhin-releases/issues
+
+## 1. Core Typing Engine (100% Local & Offline)
+**Sadhin** is a desktop Bangla typing utility. All keyboard typing modes — **English**, **Bangla Unicode**, **Phonetic Bangla (Avro-compatible)**, and **Classic Bangla (ANSI)** — along with offline dictionaries, spelling suggestions, ANSI ↔ Unicode conversion, and settings operate **100% locally on your device**.
+
+- Sadhin **never logs, records, stores, or transmits your keystrokes** to any developer server or third party.
+- Your configuration (`config.json`) is saved locally in your Windows user profile (`%LOCALAPPDATA%\Sadhin\`).
+
+## 2. Optional Internet-Connected Features (Disabled by Default)
+Sadhin includes two **strictly opt-in** features that are **OFF by default** and make zero network connections unless you explicitly enable and trigger them:
+
+1. **Optional Real-Time Bangla → English Translation (`Ctrl + Alt + T`):**
+   - When enabled and triggered by you, only the specific text you explicitly type or dictate for translation is sent directly from your PC to the translation backend you chose (**Google Translate / MyMemory** or **Google Gemini API** using your own API key).
+   - If you provide a personal Gemini API key, it is stored locally on your PC under `%LOCALAPPDATA%\Sadhin\translate_gemini.key` and is sent only to Google's official Gemini API endpoint.
+2. **Optional Bangla Voice Typing Helper (`Ctrl + Alt + M`):**
+   - When enabled by you, Sadhin opens a local-only helper page on `127.0.0.1` in your browser using the browser's built-in Web Speech API. Audio is processed by your browser's speech recognition service according to your browser's privacy policy. Sadhin does not record or store audio files.
+   - If you also opt in to **Gemini AI Bangla Polish**, the dictated Bangla text is sent directly to Google's Gemini API using your own API key to add punctuation and standard spelling.
+
+## 3. Data Collection, Ads & Analytics
+- Sadhin contains **no ads**, **no telemetry**, **no analytics SDKs**, and **no user tracking**.
+- The developer does **not** operate any backend server that collects personal data.
+
+## 4. Children's Privacy
+Sadhin does not knowingly collect personal information from anyone, including children under 13.
+
+## 5. Changes to This Policy
+Any updates to this Privacy Policy will be published on this page with an updated effective date.
