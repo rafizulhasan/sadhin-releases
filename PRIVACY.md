@@ -1,6 +1,6 @@
 # Privacy Policy — Sadhin (স্বাধীন)
 
-**Effective Date:** December 27, 2026  
+**Effective Date:** December 28, 2026  
 **Developer / Publisher:** MD. RAFIZUL HASAN  
 **Contact:** https://github.com/rafizulhasan/sadhin-releases/issues
 
@@ -9,7 +9,7 @@
 
 - Sadhin **never logs, records, stores, or transmits your keystrokes** or converted Word documents to any developer server or third party.
 - Legacy `.doc` conversion (when explicitly initiated by the user) invokes the locally installed Microsoft Word or LibreOffice with macros and external link updates disabled; zero document data leaves your PC.
-- Your configuration (`config.json`) is saved locally in your Windows user profile (`%LOCALAPPDATA%\Sadhin\`).
+- Your configuration (`config.json`) is saved locally in your Windows user profile (`%LOCALAPPDATA%\Sadhin\`) or Linux XDG config directory (`~/.config/sadhin/`).
 
 ## 2. Optional Internet-Connected Features (Disabled by Default)
 Sadhin includes two **strictly opt-in** features that are **OFF by default** and make zero network connections unless you explicitly enable and trigger them:
@@ -28,5 +28,9 @@ Sadhin includes two **strictly opt-in** features that are **OFF by default** and
 ## 4. Children's Privacy
 Sadhin does not knowingly collect personal information from anyone, including children under 13.
 
-## 5. Changes to This Policy
+## 5. Related Legal Documents
+- **End-User License Agreement (EULA):** https://github.com/rafizulhasan/sadhin-releases/blob/main/EULA.md
+- **Third-Party Open-Source Licenses:** https://github.com/rafizulhasan/sadhin-releases/blob/main/THIRD_PARTY_NOTICES.md
+
+## 6. Changes to This Policy
 Any updates to this Privacy Policy will be published on this page with an updated effective date.
