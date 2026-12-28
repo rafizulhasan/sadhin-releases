@@ -2,7 +2,7 @@
 
 **স্বাধীন (Sadhin)** হলো **Windows 10/11 (64-bit)** এবং **Linux (64-bit · Wayland & X11)**-এর জন্য তৈরি একটি ১০০% পিওর নেটিভ **Rust** বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও (**জিরো WebView2, চরম হালকা র‍্যাম**)।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release (v1.9.4)](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে আপনার অপারেটিং সিস্টেম অনুযায়ী **Windows** অথবা **Linux** ভার্সন ডাউনলোড করুন।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release (v1.9.5)](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে আপনার অপারেটিং সিস্টেম অনুযায়ী **Windows** অথবা **Linux** ভার্সন ডাউনলোড করুন।
 
 ---
 
@@ -10,10 +10,10 @@
 
 | অপারেটিং সিস্টেম | ফাইল | ইনস্টলেশন / আপডেট পদ্ধতি |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | `Sadhin-Setup-v1.9.4.exe` | ডাবল-ক্লিক করে ইনস্টল/আপডেট করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল), অথবা আগের ভার্সনের **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে আপডেট করুন |
-| **Windows Portable** | `Sadhin-v1.9.4-Windows-x64-Portable.zip` | আনজিপ করে সরাসরি `Sadhin.exe` চালু করুন |
-| **Ubuntu / Debian / Mint** | `Sadhin-v1.9.4-Linux-x64.deb` | `sudo apt install ./Sadhin-v1.9.4-Linux-x64.deb && sadhin-linux --setup` |
-| **Fedora / Arch / অন্যান্য Linux** | `Sadhin-v1.9.4-Linux-x64.tar.gz` | আনজিপ করে `./install.sh` রান করুন, এরপর `sadhin-linux --setup` |
+| **Windows 10/11 (64-bit)** | `Sadhin-Setup-v1.9.5.exe` | ডাবল-ক্লিক করে ইনস্টল/আপডেট করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল), অথবা আগের ভার্সনের **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে আপডেট করুন |
+| **Windows Portable** | `Sadhin-v1.9.5-Windows-x64-Portable.zip` | আনজিপ করে সরাসরি `Sadhin.exe` চালু করুন |
+| **Ubuntu / Debian / Mint** | `Sadhin-v1.9.5-Linux-x64.deb` | `sudo apt install ./Sadhin-v1.9.5-Linux-x64.deb && sadhin-linux --setup` |
+| **Fedora / Arch / অন্যান্য Linux** | `Sadhin-v1.9.5-Linux-x64.tar.gz` | আনজিপ করে `./install.sh` রান করুন, এরপর `sadhin-linux --setup` |
 
 > **Linux ইনপুট সোর্স যোগ করা:** ইনস্টলের পর **Settings → Keyboard → Input Sources** থেকে **Bangla (Sadhin)** যুক্ত করে নিন।
 
