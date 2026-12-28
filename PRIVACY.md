@@ -11,8 +11,8 @@
 - Legacy `.doc` conversion (when explicitly initiated by the user) invokes the locally installed Microsoft Word or LibreOffice with macros and external link updates disabled; zero document data leaves your PC.
 - Your configuration (`config.json`) is saved locally in your Windows user profile (`%LOCALAPPDATA%\Sadhin\`) or Linux XDG config directory (`~/.config/sadhin/`).
 
-## 2. Optional Internet-Connected Features (Disabled by Default)
-Sadhin includes two **strictly opt-in** features that are **OFF by default** and make zero network connections unless you explicitly enable and trigger them:
+## 2. Optional Internet-Connected & Local Helper Features (Disabled by Default)
+Sadhin includes strictly **opt-in** features that are **OFF by default**:
 
 1. **Optional Real-Time Bangla → English Translation (`Ctrl + Alt + T`):**
    - When enabled and triggered by you, only the specific text you explicitly type or dictate for translation is sent directly from your PC to the translation backend you chose (**Google Translate / MyMemory** or **Google Gemini API** using your own API key).
@@ -20,6 +20,9 @@ Sadhin includes two **strictly opt-in** features that are **OFF by default** and
 2. **Optional Bangla Voice Typing Helper (`Ctrl + Alt + M`):**
    - When enabled by you, Sadhin opens a local-only helper page on `127.0.0.1` in your browser using the browser's built-in Web Speech API. Audio is processed by your browser's speech recognition service according to your browser's privacy policy. Sadhin does not record or store audio files.
    - If you also opt in to **Gemini AI Bangla Polish**, the dictated Bangla text is sent directly to Google's Gemini API using your own API key to add punctuation and standard spelling.
+3. **Optional Smart Form Field Auto-Switch & Browser Extension (`v1.9.4+` — Local Only):**
+   - **Step 1 (Windows UI Automation):** When enabled, inspects only the focused input element's metadata (`IsPassword`, `Name`, `AutomationId`, `HelpText`, editability) locally to switch between Bangla and English. It **never** reads typed content or sends data over the network.
+   - **Step 2 (Optional Browser Extension v1.1.0 + Localhost Bridge on `127.0.0.1:47896`):** Protected by a 256-bit local pairing token (`X-Sadhin-Token`) and extension-only `Origin` checks. The extension stores field pins solely in your browser's local storage (`chrome.storage.local`) and **never** reads `input.value`, page contents you type, or keystrokes. No data leaves your PC.
 
 ## 3. Data Collection, Ads & Analytics
 - Sadhin contains **no ads**, **no telemetry**, **no analytics SDKs**, and **no user tracking**.

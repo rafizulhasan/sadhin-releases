@@ -33,6 +33,7 @@ All core typing modes (**English**, **Bangla Unicode**, **Phonetic Bangla**, and
 The Software includes strictly optional, **disabled-by-default** features that connect to third-party services only when explicitly enabled and triggered by you:
 - **Real-Time Translation (`Ctrl + Alt + T`):** Uses Google Translate, MyMemory, or the Google Gemini API (using your own API key).
 - **Voice Typing Helper (`Ctrl + Alt + M`):** Uses your local web browser's built-in Web Speech API and, if enabled, the Google Gemini API for Bangla punctuation/spelling polish.
+- **Smart Form Field Auto-Switch & Optional Browser Extension (`127.0.0.1:47896`):** Operates strictly locally on your device using field metadata or user-pinned rules only; never reads typed text (`input.value`) or sends data to the Developer.
 
 Your use of any third-party service is governed by that provider's own terms of service and privacy policy. You are solely responsible for securing and managing your own API keys, quotas, and any fees charged by third-party API providers.
 
