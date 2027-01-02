@@ -29,8 +29,20 @@ Sadhin is built in pure Rust using the following open-source crates:
 | `flate2` | MIT OR Apache-2.0 | Alex Crichton & Rust flate2 Contributors (`https://github.com/rust-lang/flate2-rs`) |
 | `quick-xml` | MIT | Johann Tuffe & Contributors (`https://github.com/tafia/quick-xml`) |
 | `zip` | MIT | Mathijs van de Nes & zip-rs Contributors (`https://github.com/zip-rs/zip2`) |
+| `tinyasr` (`v0.2.0`) | Apache-2.0 | Daniil Karaush / TelegramMessenger TinyASR (`https://github.com/dkaraush/tinyasr`) |
 | `embed-resource` (build-time) | MIT | nabijaczleweli (`https://github.com/nabijaczleweli/rust-embed-resource`) |
 | `cc` (Linux build-time) | MIT OR Apache-2.0 | Alex Crichton & Rust cc-rs Contributors (`https://github.com/rust-lang/cc-rs`) |
+
+---
+
+## 2.1 Optional On-Demand Offline Voice Models (Not Bundled in Installers)
+
+When a user explicitly chooses to download the optional offline Bangla voice typing models from **Settings → Voice**, Sadhin downloads the following open-source model weights over HTTPS directly into `%LOCALAPPDATA%\Sadhin\models\tinyasr\`:
+
+- **TelegramMessenger / TinyASR Bangla Model (`bn.tzf`):** Licensed under **Apache License 2.0** (`https://huggingface.co/TelegramMessenger/TinyASR`).
+- **Silero VAD (`silero_vad.onnx`):** Voice Activity Detection model redistributed with TinyASR under **Apache License 2.0** (`https://huggingface.co/TelegramMessenger/TinyASR` / `https://github.com/snakers4/silero-vad`).
+
+These model files are strictly optional data files (never bundled inside Sadhin installers or MSIX packages) and can be deleted anytime in one click from Settings.
 
 ---
 
