@@ -2,7 +2,7 @@
 
 **স্বাধীন (Sadhin)** হলো **Windows 10/11 (64-bit)** এবং **Linux (64-bit · Wayland & X11)**-এর জন্য তৈরি একটি ১০০% পিওর নেটিভ **Rust** বাংলা টাইপিং ইঞ্জিন ও ডেস্কটপ স্টুডিও (**জিরো WebView2, চরম হালকা র‍্যাম**)।
 
-> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release (v1.9.8)](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে আপনার অপারেটিং সিস্টেম অনুযায়ী **Windows**, **Microsoft Store (MSIX)** অথবা **Linux** ভার্সন ডাউনলোড করুন।
+> **Download:** ডান পাশের **Releases** সেকশন অথবা [Latest Release (v1.9.9)](https://github.com/rafizulhasan/sadhin-releases/releases/latest) থেকে আপনার অপারেটিং সিস্টেম অনুযায়ী **Windows**, **Microsoft Store (MSIX)** অথবা **Linux** ভার্সন ডাউনলোড করুন।
 
 ---
 
@@ -10,12 +10,12 @@
 
 | অপারেটিং সিস্টেম | ফাইল | ইনস্টলেশন / আপডেট পদ্ধতি |
 |---|---|---|
-| **Windows 10/11 (64-bit)** | `Sadhin-Setup-v1.9.8.exe` | ডাবল-ক্লিক করে ইনস্টল/আপডেট করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল), অথবা আগের ভার্সনের **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে আপডেট করুন |
-| **Windows Portable** | `Sadhin-v1.9.8-Windows-x64-Portable.zip` | আনজিপ করে সরাসরি `Sadhin.exe` চালু করুন |
-| **Microsoft Store Package** | `Sadhin-v1.9.8-x64.msix` | Microsoft Store (`RAFIZ.sadhin`) প্যাকেজ (`legal\` ও `browser-extension\` বান্ডেলসহ) |
-| **Browser Extension (Chrome / Edge / Brave)** | `Sadhin-Browser-Extension-v1.9.8.zip` | আনজিপ করে `Load unpacked` দিয়ে যোগ করুন (অপশনাল স্মার্ট ফর্ম অটো-সুইচ) |
-| **Ubuntu / Debian / Mint** | `Sadhin-v1.9.8-Linux-x64.deb` | `sudo apt install ./Sadhin-v1.9.8-Linux-x64.deb && sadhin-linux --setup` |
-| **Fedora / Arch / অন্যান্য Linux** | `Sadhin-v1.9.8-Linux-x64.tar.gz` | আনজিপ করে `./install.sh` রান করুন, এরপর `sadhin-linux --setup` |
+| **Windows 10/11 (64-bit)** | `Sadhin-Setup-v1.9.9.exe` | ডাবল-ক্লিক করে ইনস্টল/আপডেট করুন (অ্যাপ + ৪টি **SutonnyPro** ফন্ট অটো ইনস্টল), অথবা আগের ভার্সনের **Settings → সম্পর্কে (About)** থেকে ১-ক্লিকে আপডেট করুন |
+| **Windows Portable** | `Sadhin-v1.9.9-Windows-x64-Portable.zip` | আনজিপ করে সরাসরি `Sadhin.exe` চালু করুন |
+| **Microsoft Store Package** | `Sadhin-v1.9.9-x64.msix` | Microsoft Store (`RAFIZ.sadhin`) প্যাকেজ (`legal\` ও `browser-extension\` বান্ডেলসহ) |
+| **Browser Extension (Chrome / Edge / Brave)** | `Sadhin-Browser-Extension-v1.9.9.zip` | আনজিপ করে `Load unpacked` দিয়ে যোগ করুন (অপশনাল স্মার্ট ফর্ম অটো-সুইচ) |
+| **Ubuntu / Debian / Mint** | `Sadhin-v1.9.9-Linux-x64.deb` | `sudo apt install ./Sadhin-v1.9.9-Linux-x64.deb && sadhin-linux --setup` |
+| **Fedora / Arch / অন্যান্য Linux** | `Sadhin-v1.9.9-Linux-x64.tar.gz` | আনজিপ করে `./install.sh` রান করুন, এরপর `sadhin-linux --setup` |
 
 > **Linux ইনপুট সোর্স যোগ করা:** ইনস্টলের পর **Settings → Keyboard → Input Sources** থেকে **Bangla (Sadhin)** যুক্ত করে নিন।
 
